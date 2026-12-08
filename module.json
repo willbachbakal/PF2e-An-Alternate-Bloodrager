@@ -1,6 +1,6 @@
 {
-  "id": "",
-  "title": "",
+  "id": "an-alternate-bloodrager",
+  "title": "An Alternate Bloodrager",
   "version": "#{VERSION}#",
   "library": "false",
   "compatibility": {
@@ -20,7 +20,7 @@
       }
     }
   },
-  "description": "",
+  "description": "An alternate take on the Barbarian's Bloodrager class archetype in Pathfinder Second Edition, overhauling its mechanics around more consistent spellcasting.",
   "authors": [
     {
       "name": "Teridax68",
@@ -29,9 +29,9 @@
   ],
   "packs": [
     {
-      "name": "",
-      "label": "",
-      "path": "packs/",
+      "name": "an-alternate-bloodrager",
+      "label": "An Alternate Bloodrager",
+      "path": "packs/an-alternate-bloodrager",
       "type": "Item",
       "system": "pf2e",
       "flags": {}
@@ -44,5 +44,5 @@
   "manifest": "#{MANIFEST}#",
   "download": "#{DOWNLOAD}#",
   "license": "LICENSE",
-  "readme": ""
+  "readme": "https://homebrewery.naturalcrit.com/share/0D-vlgQLn_mQ"
 }
